@@ -1,19 +1,8 @@
 name: Update genome dataset
 
 on:
-
-  schedule:
-    - cron: '0 0 1 * *'
-
-  push:
-    branches:
-      - main
-
-  pull_request:
-    branches:
-      - main
-
-  workflow_dispatch: 
+  # Frozen snapshot: schedule and push triggers removed; manual runs only.
+  workflow_dispatch:
 
 jobs:
   build:

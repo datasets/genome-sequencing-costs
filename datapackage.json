@@ -61,5 +61,9 @@
       }
     }
   ],
-  "collection": "healthcare-data"
+  "collection": "healthcare-data",
+  "upkeep": {
+    "mode": "frozen",
+    "snapshot": "2024-11-04"
+  }
 }

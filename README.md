@@ -2,6 +2,8 @@
 
 DNA Sequencing Costs
 
+**No longer updated:** this is a frozen snapshot (data to May 2022, captured 2024-11-04). NHGRI has not updated its sequencing-cost data since May 2023, so the monthly refresh was stopped; it can be re-run by hand if NHGRI publishes new figures.
+
 ## Data
 
 ### Description
