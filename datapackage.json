@@ -50,66 +50,93 @@
     {
       "name": "cost-per-genome",
       "title": "Sequencing a human genome got about 180,000 times cheaper in 20 years",
-      "resourceName": "sequencing-costs",
-      "specType": "plot",
+      "specType": "vega-lite",
       "spec": {
-        "dateFields": [
-          "Date"
-        ],
-        "height": 400,
-        "marginLeft": 64,
-        "x": {
-          "label": null
-        },
-        "y": {
-          "type": "log",
-          "grid": true,
-          "label": "Cost per genome (US dollars, log scale)",
-          "tickFormat": "$~s"
-        },
-        "marks": [
+        "width": "container",
+        "height": 360,
+        "layer": [
           {
-            "type": "line",
-            "x": "Date",
-            "y": "Cost per Genome",
-            "stroke": "#111827",
-            "tip": true
+            "mark": {
+              "type": "line",
+              "color": "#111827"
+            },
+            "encoding": {
+              "x": {
+                "field": "Date",
+                "type": "temporal",
+                "axis": {
+                  "title": null,
+                  "format": "%Y"
+                }
+              },
+              "y": {
+                "field": "Cost per Genome",
+                "type": "quantitative",
+                "scale": {
+                  "type": "log"
+                },
+                "axis": {
+                  "title": "Cost per genome (US dollars, log scale)",
+                  "format": "$~s"
+                }
+              },
+              "tooltip": [
+                {
+                  "field": "Date",
+                  "type": "temporal",
+                  "format": "%b %Y"
+                },
+                {
+                  "field": "Cost per Genome",
+                  "type": "quantitative",
+                  "format": "$,.0f",
+                  "title": "Cost per genome"
+                }
+              ]
+            }
           },
           {
-            "type": "text",
-            "staticData": [
-              {
-                "Date": "2001-09",
-                "v": 95263071.923,
-                "label": "$95 million in 2001"
+            "data": {
+              "values": [
+                {
+                  "Date": "2001-09-01",
+                  "v": 95263071.923,
+                  "label": "$95 million in 2001"
+                },
+                {
+                  "Date": "2022-05-01",
+                  "v": 524.625,
+                  "label": "About $500 in 2022"
+                }
+              ]
+            },
+            "mark": {
+              "type": "text",
+              "fontSize": 11,
+              "dy": -10,
+              "align": {
+                "expr": "datum.v > 1000 ? 'left' : 'right'"
               }
-            ],
-            "x": "Date",
-            "y": "v",
-            "text": "label",
-            "fontSize": 11,
-            "textAnchor": "start",
-            "dx": 8,
-            "dy": -2
-          },
-          {
-            "type": "text",
-            "staticData": [
-              {
-                "Date": "2022-05",
-                "v": 524.625,
-                "label": "About $500 in 2022"
+            },
+            "encoding": {
+              "x": {
+                "field": "Date",
+                "type": "temporal"
+              },
+              "y": {
+                "field": "v",
+                "type": "quantitative"
+              },
+              "text": {
+                "field": "label"
               }
-            ],
-            "x": "Date",
-            "y": "v",
-            "text": "label",
-            "fontSize": 11,
-            "textAnchor": "end",
-            "dy": -14
+            }
           }
         ]
-      }
+      },
+      "resources": [
+        "sequencing-costs"
+      ]
     }
   ],
   "collection": "healthcare-data",
