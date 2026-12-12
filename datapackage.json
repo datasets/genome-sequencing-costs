@@ -1,7 +1,7 @@
 {
   "name": "genome-sequencing-costs",
-  "title": "Costs associated with DNA sequencing since 2001",
-  "description": "For many years, the National Human Genome Research Institute (NHGRI) has tracked the costs associated with DNA sequencing performed at the sequencing centers funded by the Institute. This information has served as an important benchmark for assessing improvements in DNA sequencing technologies and for establishing the DNA sequencing capacity of the NHGRI Genome Sequencing Program (GSP). Here, NHGRI provides an analysis of these data, which gives one view of the remarkable improvements in DNA sequencing technologies and data-production pipelines in recent years.",
+  "title": "The cost of sequencing a human genome since 2001",
+  "description": "Sequencing a human genome cost about $95 million in 2001 and about $500 by 2022, roughly 180,000 times less. The data tracks the cost per genome and per megabase at sequencing centres funded by the US National Human Genome Research Institute, from 2001 to 2022.",
   "homepage": "https://www.genome.gov/about-genomics/fact-sheets/DNA-Sequencing-Costs-Data",
   "version": "may2022",
   "licenses": [
@@ -48,15 +48,66 @@
   ],
   "views": [
     {
-      "name": "graph",
-      "title": "The cost of sequencing a human-sized genome",
+      "name": "cost-per-genome",
+      "title": "Sequencing a human genome got about 180,000 times cheaper in 20 years",
       "resourceName": "sequencing-costs",
-      "specType": "simple",
+      "specType": "plot",
       "spec": {
-        "type": "line",
-        "group": "Date",
-        "series": [
-          "Cost per Genome"
+        "dateFields": [
+          "Date"
+        ],
+        "height": 400,
+        "marginLeft": 64,
+        "x": {
+          "label": null
+        },
+        "y": {
+          "type": "log",
+          "grid": true,
+          "label": "Cost per genome (US dollars, log scale)",
+          "tickFormat": "$~s"
+        },
+        "marks": [
+          {
+            "type": "line",
+            "x": "Date",
+            "y": "Cost per Genome",
+            "stroke": "#111827",
+            "tip": true
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "Date": "2001-09",
+                "v": 95263071.923,
+                "label": "$95 million in 2001"
+              }
+            ],
+            "x": "Date",
+            "y": "v",
+            "text": "label",
+            "fontSize": 11,
+            "textAnchor": "start",
+            "dx": 8,
+            "dy": -2
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "Date": "2022-05",
+                "v": 524.625,
+                "label": "About $500 in 2022"
+              }
+            ],
+            "x": "Date",
+            "y": "v",
+            "text": "label",
+            "fontSize": 11,
+            "textAnchor": "end",
+            "dy": -14
+          }
         ]
       }
     }
