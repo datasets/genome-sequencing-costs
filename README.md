@@ -11,7 +11,7 @@ Sequencing a human genome cost about $95 million in 2001 and about $500 by 2022,
 > For many years, the National Human Genome Research Institute (NHGRI) has tracked the costs associated with DNA sequencing performed at the sequencing centers funded by the Institute. This information has served as an important benchmark for assessing improvements in DNA sequencing technologies and for establishing the DNA sequencing capacity of the NHGRI Genome Sequencing Program (GSP). Here, NHGRI provides an analysis of these data, which gives one view of the remarkable improvements in DNA sequencing technologies and data-production pipelines in recent years.
 
 ### Temporal coverage
-> 2001-2023
+September 2001 to May 2022
 
 ### Further Information
 > For further information regarding cost categories, DNA Sequencing Technologies, Quality and Genome Coverage please visit: http://www.genome.gov/sequencingcosts/
