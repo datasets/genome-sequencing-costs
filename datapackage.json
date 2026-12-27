@@ -1,7 +1,7 @@
 {
   "name": "genome-sequencing-costs",
   "title": "The cost of sequencing a human genome since 2001",
-  "description": "Sequencing a human genome cost about $95 million in 2001 and about $500 by 2022, roughly 180,000 times less. The data tracks the cost per genome and per megabase at sequencing centres funded by the US National Human Genome Research Institute, from 2001 to 2022.",
+  "description": "Producing the raw DNA sequence of a human genome cost about $95 million in 2001 and about $500 by 2022, roughly 180,000 times less. That leaves out quality checks, assembling the genome and interpreting it. The data tracks the estimated cost per genome and per megabase at sequencing centres funded by the US National Human Genome Research Institute, from 2001 to 2022.",
   "homepage": "https://www.genome.gov/about-genomics/fact-sheets/DNA-Sequencing-Costs-Data",
   "version": "may2022",
   "licenses": [
@@ -50,6 +50,7 @@
     {
       "name": "cost-per-genome",
       "title": "Sequencing a human genome got about 180,000 times cheaper in 20 years",
+      "description": "NHGRI's estimate of the cost of producing the sequence, not of analysing it. From January 2008 the figures are for newer sequencing machines.",
       "specType": "vega-lite",
       "spec": {
         "width": "container",
