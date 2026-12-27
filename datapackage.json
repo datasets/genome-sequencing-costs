@@ -114,7 +114,9 @@
             "mark": {
               "type": "text",
               "fontSize": 11,
-              "dy": -10,
+              "dy": {
+                "expr": "datum.v > 1000 ? -10 : 18"
+              },
               "align": {
                 "expr": "datum.v > 1000 ? 'left' : 'right'"
               }
