@@ -4,6 +4,10 @@ Sequencing a human genome cost about $95 million in 2001 and about $500 by 2022,
 
 **No longer updated:** this is a frozen snapshot (data to May 2022, captured 2024-11-04). NHGRI has not updated its sequencing-cost data since May 2023, so the monthly refresh was stopped; it can be re-run by hand if NHGRI publishes new figures.
 
+## Stories from this data
+
+- [DNA sequencing cost over time: from $95 million a genome](https://datahub.io/blog/the-evolution-of-dna-sequencing-costs-insights-from-2001-to-2022): Reading one person's whole genome cost about $95 million in 2001. By 2022 it cost about $525, and a year later one company had got it down to $200. What the cost figures show, and who uses DNA sequencing now.
+
 ## Data
 
 ### Description
